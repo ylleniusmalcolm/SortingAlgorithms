@@ -89,6 +89,7 @@ namespace radix
     void RadixSort(T* first, size_t length)
     {
         static_assert(std::is_arithmetic_v<T>, "Can only be used on arithmetic types.");
+        static_assert(!std::is_same_v<rType<T>, void>, "Type can only be 8, 16, 32 or 64 bits.");
 
         //Needs a second buffer.
         T *second = new T[length];
@@ -158,6 +159,7 @@ namespace radix
     void RadixSort(std::vector<T> &first)
     {
         static_assert(std::is_arithmetic_v<T>, "Can only be used on arithmetic types.");
+        static_assert(!std::is_same_v<rType<T>, void>, "Type can only be 8, 16, 32 or 64 bits.");
 
         //Needs a second buffer.
         std::vector<T> second = std::vector<T>();

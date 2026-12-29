@@ -32,6 +32,4 @@ int main()
             (double)count << " seconds per run at " << std::setprecision(3) << (double)(len * count) /
             ((double)t / CLOCKS_PER_SEC) << " iterations per second." << std::endl;    
     }    
-
-    return 0;
 }
